@@ -141,9 +141,8 @@ for sys in darwin linux_x86_64 linux_aarch64; do
 done
 
 if [[ "$updates" == true ]]; then
-  echo "[*] Applying Home Manager config..."
-  home-manager switch
-  echo "[✔] Warp updated successfully with verified hashes"
+  echo "[*] Warp updated successfully with verified hashes"
+  echo "[i] Note: You may want to rebuild your system/home-manager config to use the new version"
 else
-  echo "[✔] All versions and hashes are correct"
+  echo "[*] All versions and hashes are correct"
 fi
